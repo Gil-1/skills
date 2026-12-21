@@ -1,0 +1,6 @@
+interface:
+  display_name: "Patch Retro"
+  short_description: "Find repeat patches and propose structural fixes"
+  default_prompt: "Use $patch-retro to review the past week of changes for areas that keep getting patched."
+policy:
+  allow_implicit_invocation: false
